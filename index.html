@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Подберите ноты, которые красиво сочетаются друг с другом. Гид по парфюмерному наслаиванию."
+    />
+    <meta name="theme-color" content="#412E27" />
+    <title>Ноты — гид по сочетанию ароматов</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#/" aria-label="Бахур и мускус — на главную">
+        <img class="brand-logo" src="./logo.svg" alt="" aria-hidden="true" />
+        <span>Бахур и мускус</span>
+      </a>
+      <nav class="header-nav" aria-label="Основная навигация">
+        <a class="nav-link" href="#/notes" data-notes-link>Все ноты</a>
+        <a class="nav-link guide-nav-link" href="#/guides/how-to-layer-perfume">Гид</a>
+        <button
+          class="menu-button"
+          type="button"
+          aria-expanded="false"
+          aria-controls="note-menu"
+        >
+          <span>Выбрать ноту</span>
+          <span class="menu-chevron" aria-hidden="true">⌄</span>
+        </button>
+      </nav>
+    </header>
+
+    <div class="menu-backdrop" hidden></div>
+    <aside class="note-menu" id="note-menu" aria-label="Меню нот" hidden>
+      <div class="menu-heading">
+        <div>
+          <p class="eyebrow">Навигация по нотам</p>
+          <h2>Что ищем?</h2>
+        </div>
+        <button class="menu-close" type="button" aria-label="Закрыть меню">×</button>
+      </div>
+      <div class="menu-list" id="menu-list"></div>
+      <p class="menu-caption">Выберите ноту, чтобы посмотреть её сочетания</p>
+    </aside>
+
+    <main id="app" tabindex="-1"></main>
+
+    <footer class="site-footer">
+      <a class="footer-brand" href="#/">БАХУР И МУСКУС</a>
+      <p>Пробуйте, прислушивайтесь к себе и создавайте свой аромат.</p>
+      <a class="back-to-top" href="#/">Вернуться к нотам <span aria-hidden="true">↑</span></a>
+      <div class="footer-info">
+        <section class="footer-contacts" aria-label="Контакты">
+          <a href="https://t.me/bahur_kazan_help" target="_blank" rel="noopener noreferrer">Написать нам</a>
+          <a href="https://t.me/bahur_kazan" target="_blank" rel="noopener noreferrer">Телеграм-канал</a>
+          <a href="https://vk.ru/bahur_kazan" target="_blank" rel="noopener noreferrer">ВКонтакте</a>
+          <a href="https://www.instagram.com/bahur.musk/" target="_blank" rel="noopener noreferrer">Instagram*</a>
+        </section>
+        <section class="footer-legal" aria-label="Правовая информация">
+          <p>* Meta Platforms Inc. признана экстремистской организацией, её деятельность запрещена на территории РФ.</p>
+          <p>© 2026 bahurmusk.ru</p>
+          <p>Сайт носит информационный характер и не является публичной офертой.</p>
+        </section>
+      </div>
+    </footer>
+  </body>
+</html>
